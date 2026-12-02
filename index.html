@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Par ou Ímpar | Desafio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="topo">
+            <div class="marca"><span class="marca-icone">✦</span> DESAFIO RÁPIDO</div>
+            <div class="status"><span class="status-ponto"></span> PRONTO PARA JOGAR</div>
+        </header>
+
+        <section class="intro">
+            <p class="sobretitulo">UM JOGO DE SORTE E ESTRATÉGIA</p>
+            <h1>Par ou <span>Ímpar?</span></h1>
+            <p class="descricao">Escolha seu lado, faça sua aposta e descubra se a sorte está com você.</p>
+        </section>
+
+        <section class="painel">
+            <div class="painel-cabecalho">
+                <div>
+                    <p class="etapa">ETAPA 01</p>
+                    <h2>Faça sua escolha</h2>
+                </div>
+                <label class="dificuldade">
+                    <span>VELOCIDADE</span>
+                    <select id="dificuldade" aria-label="Velocidade do sorteio">
+                        <option value="150">Lenta</option>
+                        <option value="80" selected>Normal</option>
+                        <option value="35">Rápida</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="escolhas">
+                <button class="escolha par" id="btnPar" type="button">
+                    <span class="escolha-simbolo">2</span>
+                    <span class="escolha-nome">PAR</span>
+                    <span class="escolha-detalhe">0 · 2 · 4 · 6 · 8</span>
+                </button>
+                <button class="escolha impar" id="btnImpar" type="button">
+                    <span class="escolha-simbolo">7</span>
+                    <span class="escolha-nome">ÍMPAR</span>
+                    <span class="escolha-detalhe">1 · 3 · 5 · 7 · 9</span>
+                </button>
+            </div>
+
+            <div class="sorteio">
+                <p class="etapa">ETAPA 02 · NÚMERO SORTEADO</p>
+                <div class="numero-area">
+                    <span id="nroAleatorio" class="numero">?</span>
+                </div>
+                <p id="mensagem" class="mensagem" aria-live="polite">Escolha PAR ou ÍMPAR para começar.</p>
+            </div>
+
+            <div class="acoes">
+                <button id="btnPlay" class="botao principal" type="button"><span>▶</span> JOGAR</button>
+                <button id="btnPause" class="botao secundario" type="button" disabled><span>Ⅱ</span> PAUSAR</button>
+                <button id="btnStop" class="botao discreto" type="button"><span>↻</span> REINICIAR</button>
+            </div>
+            <p class="dica">DICA: escolha um lado e pressione JOGAR. Pause para revelar o resultado.</p>
+        </section>
+
+        <section class="placar">
+            <div class="placar-item">
+                <span class="placar-rotulo">VITÓRIAS</span>
+                <strong id="vitorias">0</strong>
+            </div>
+            <div class="placar-divisor"></div>
+            <div class="placar-item">
+                <span class="placar-rotulo">DERROTAS</span>
+                <strong id="derrotas">0</strong>
+            </div>
+            <div class="placar-divisor"></div>
+            <div class="placar-item">
+                <span class="placar-rotulo">PARTIDAS</span>
+                <strong id="partidas">0</strong>
+            </div>
+        </section>
+
+        <footer>DESAFIO PAR OU ÍMPAR <span>•</span> BOA SORTE!</footer>
+    </main>
+</body>
+</html>
